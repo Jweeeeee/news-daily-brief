@@ -179,10 +179,22 @@
           "summary": "12-10 为交易日且已收盘。新华财经/中新经纬/界面新闻三方口径一致：上证指数收 3652.71 点、涨 0.49%（沪市成交 8038 亿元）；深证成指收 10795.10 点、涨 1.20%（深市成交 8635 亿元）；创业板指收 2339.31 点、涨 1.52%（成交 4010 亿元）。沪深两市合计成交约 1.67-1.68 万亿元，较上一交易日放量约 2455 亿元；全市场逾 4600 只个股上涨、约 60 只涨停。板块两端：餐饮旅游、乳业、免税店、白酒、休闲食品、半导体、贵金属、地产涨幅居前；石油天然气、海运、电信领跌。主力/北向资金逐项净额本窗口未取到结构化数据，不硬编数字，列为缺口。",
           "sources": [
             {
-              "name": "新华财经 / 中新经纬 / 界面新闻（三方口径一致）",
-              "url": "https://www.jiemian.com/article/13680000.html",
+              "name": "新华财经 / 中国金融信息网",
+              "url": "https://www.cnfin.com/yw-lb/detail/20261210/4507238_1.html",
               "date": "2026-12-10",
-              "note": "A股收盘收评，三方一致"
+              "note": "收评，点位与分市场成交额"
+            },
+            {
+              "name": "中新经纬 / 中新网",
+              "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746152.shtml",
+              "date": "2026-12-10",
+              "note": "收评，板块两端"
+            },
+            {
+              "name": "界面新闻",
+              "url": "https://m.jiemian.com/article/15431501.html",
+              "date": "2026-12-10",
+              "note": "收评，涨跌家数与成交额"
             }
           ]
         }
@@ -207,24 +219,30 @@
               "name": "The Hill",
               "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/",
               "date": "2026-12-09",
-              "note": "媒体报道"
+              "note": "伊朗政策"
             }
           ]
         },
         {
-          "title": "乌克兰战事简报：扎波罗热核电站遭袭后局势与欧洲防务开支议题并行",
-          "summary": "Neural Wire 12-10 汇总：扎波罗热核电站周边遭袭后 IAEA 呼吁克制；欧洲多国讨论提高防务开支与对乌援助。属媒体综述，前线具体情况以官方/一手来源为准。",
+          "title": "乌克兰战事简报：鲁比奥称泽连斯基对美国「忘恩负义」，和谈无近期出路",
+          "summary": "《卫报》12-10 战事简报：美国国务卿鲁比奥表示基辅须对美方支持展现「感激与感恩」，并称乌克兰危机无快速退出路径；同日奥地利投票决定在混合威胁下延长兵役制。另 Storyflo 报道鲁比奥称对伊朗经济封锁将无限期持续。均为媒体报道口径，战事与外交表态快速变动。",
           "sources": [
             {
-              "name": "Neural Wire",
-              "url": "https://neuralwire.co/articles/dec-10-morning-wire-up-us-ai-identity-laws-cyberattacks-and-more/",
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump",
               "date": "2026-12-10",
-              "note": "媒体综述"
+              "note": "战事简报"
+            },
+            {
+              "name": "Anadolu",
+              "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-10-2026/4153846",
+              "date": "2026-12-10",
+              "note": "全球晨报"
             }
           ]
         },
         {
-          "title": "伊朗经济封锁超 100 天，德黑兰临时关闭公共机构节能",
+          "title": "伊朗因经济封锁关闭政府办公室一日节油，美方海上封锁已逾百日",
           "summary": "World Watch 12-10 综述：在美国对伊朗经济封锁超过 100 天背景下，德黑兰于 12-09 关闭公共办公室与商业机构一日以节省燃料，战争 Strain 能源供应、当局呼吁居民减少消费。属媒体综述，具体伤亡与封锁强度以官方/一手来源为准。",
           "sources": [
             {

@@ -1,8 +1,36 @@
 {
   "title": "新闻日报",
   "subtitle": "游戏 · AI · 财经 · 时政与全球大事",
-  "updatedAt": "2026-12-10 18:11 CST",
+  "updatedAt": "2026-12-12 18:14 CST",
   "issues": [
+    {
+      "id": "2026-12-12-morning",
+      "type": "早报",
+      "date": "2026-12-12",
+      "file": "2026-12-12-morning.json",
+      "generatedAt": "2026-12-12 18:20 CST"
+    },
+    {
+      "id": "2026-12-12-evening",
+      "type": "晚报",
+      "date": "2026-12-12",
+      "file": "2026-12-12-evening.json",
+      "generatedAt": "2026-12-12 18:20 CST"
+    },
+    {
+      "id": "2026-12-11-evening",
+      "type": "晚报",
+      "date": "2026-12-11",
+      "file": "2026-12-11-evening.json",
+      "generatedAt": "2026-12-11 18:14 CST"
+    },
+    {
+      "id": "2026-12-11-morning",
+      "type": "早报",
+      "date": "2026-12-11",
+      "file": "2026-12-11-morning.json",
+      "generatedAt": "2026-12-11 18:12 CST"
+    },
     {
       "id": "2026-12-10-evening",
       "type": "晚报",

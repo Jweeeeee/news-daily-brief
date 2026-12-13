@@ -9,9 +9,9 @@
   "themes": [
     {
       "id": "T1",
-      "name": "AI算力 / 光模块",
+      "name": "AI算力 / 光模块 / CPO",
       "hotspot": "光模块双雄业绩高增、CPO/1.6T 扩产；AI 算力基建扩张延续，12-10 光模块链普涨",
-      "source": "12-08 晚报 / 12-09 早报 / 12-10 晚报"
+      "source": "12-08 晚报 / 12-09 早报 / 12-10 晚报（本期）"
     },
     {
       "id": "T2",
@@ -35,18 +35,18 @@
       "id": "T5",
       "name": "黄金 / 贵金属",
       "hotspot": "金价高位震荡（12-11 CFD 3725.94 美元、+1.15%；周末沿用），避险与加息预期博弈",
-      "source": "12-08 晚报 / 12-09 早报 / 12-10 晚报"
+      "source": "12-08 晚报 / 12-09 早报 / 12-10 晚报（本期）"
     },
     {
       "id": "T6",
       "name": "石油 / 油运 / 霍尔木兹",
-      "hotspot": "原油续跌（WTI -5.75%、布油 -6.00% 至 84.77 美元），库存累积与需求担忧；油运地缘绕行溢价",
+      "hotspot": "原油续跌（12-11 WTI -5.75% 至 77.20 美元、布油 -6.00% 至 84.77 美元），库存累积与需求担忧",
       "source": "12-08 晚报 / 12-10 晚报（本期）"
     },
     {
       "id": "T7",
       "name": "AI游戏 / 游戏并购",
-      "hotspot": "腾讯 4.48 亿欧元增持育碧 Vantage、The Sandbox Studio 上线、腾讯 PolyGen 3.0；12-11 Unreal Engine 5.9 编辑器内 AI 资产生成、Nexon 无代码 AI 创作「휙」、LightSpeed Kubee 一体化平台；12-13 TGA 2026 具体新作公布（BioShock/Armored Core/Mikami 三新作）与 12-12 欧美休闲手游软核测试延续催化。AI 游戏创作与并购双线。",
+      "hotspot": "腾讯 4.48 亿欧元增持育碧 Vantage、The Sandbox Studio 上线、腾讯 PolyGen 3.0；12-11 Unreal Engine 5.9 编辑器内 AI 资产生成、Nexon 无代码 AI 创作「휙」、LightSpeed Kubee 一体化平台；12-13 TGA 2026 具体新作公布（BioShock Memento Mori、Armored Core 新作、Mikami 三新作）与 12-12 欧美休闲手游软核测试延续催化。AI 游戏创作与并购双线。",
       "source": "12-11 早晚报 / 12-12 晚报 / 12-13 早报（本期）"
     }
   ],
